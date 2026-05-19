@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Wassim Alla | UI/UX Designer Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error": "#690005",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-primary-container": "#5c0000",
+                        "inverse-surface": "#e5e2e1",
+                        "surface-tint": "#ffb4a8",
+                        "secondary-container": "#474746",
+                        "on-tertiary-container": "#292a2a",
+                        "on-tertiary": "#303031",
+                        "secondary": "#c8c6c5",
+                        "inverse-on-surface": "#313030",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "surface-dim": "#131313",
+                        "primary-container": "#ff5540",
+                        "inverse-primary": "#c00100",
+                        "surface-variant": "#353534",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "primary": "#ffb4a8",
+                        "tertiary-fixed": "#e3e2e2",
+                        "on-background": "#e5e2e1",
+                        "primary-fixed-dim": "#ffb4a8",
+                        "surface-container-highest": "#353534",
+                        "on-primary": "#690100",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "surface-container-low": "#1c1b1b",
+                        "on-surface": "#e5e2e1",
+                        "on-surface-variant": "#ebbbb4",
+                        "on-tertiary-fixed-variant": "#464747",
+                        "tertiary-fixed-dim": "#c7c6c6",
+                        "secondary-fixed": "#e5e2e1",
+                        "tertiary-container": "#919090",
+                        "error": "#ffb4ab",
+                        "on-secondary": "#313030",
+                        "background": "#0A0A0A",
+                        "surface-container-high": "#2a2a2a",
+                        "tertiary": "#c7c6c6",
+                        "outline": "#b18780",
+                        "surface-bright": "#3a3939",
+                        "on-secondary-fixed-variant": "#474746",
+                        "surface-container": "#121212",
+                        "on-error-container": "#ffdad6",
+                        "outline-variant": "#222222",
+                        "on-primary-fixed": "#410000",
+                        "error-container": "#93000a",
+                        "primary-fixed": "#ffdad4",
+                        "on-primary-fixed-variant": "#930100",
+                        "surface": "#0A0A0A"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "16px",
+                        "element-gap": "32px",
+                        "section-gap": "120px",
+                        "container-max": "1200px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Montserrat"],
+                        "label-sm": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg-mobile": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "display-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .neon-glow {
+            box-shadow: 0 0 30px 5px rgba(255, 85, 64, 0.2);
+        }
+        .glass-card {
+            background: rgba(18, 18, 18, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid #222222;
+        }
+        .progress-ring {
+            transform: rotate(-90deg);
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0A0A0A; }
+        ::-webkit-scrollbar-thumb { background: #222222; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #ff5540; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 bg-background/70 backdrop-blur-md">
+<div class="flex justify-between items-center px-6 py-4 w-full max-w-[1200px] mx-auto">
+<span class="font-headline-md text-headline-md font-bold text-on-background">W</span>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-sm text-label-sm" href="#home">Home</a>
+<a class="text-on-surface hover:text-primary transition-colors font-label-sm text-label-sm" href="#services">Services</a>
+<a class="text-on-surface hover:text-primary transition-colors font-label-sm text-label-sm" href="#about">About me</a>
+<a class="text-on-surface hover:text-primary transition-colors font-label-sm text-label-sm" href="#portfolio">Portfolio</a>
+<a class="text-on-surface hover:text-primary transition-colors font-label-sm text-label-sm" href="#contact">Contact me</a>
+</nav>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-label-sm text-label-sm font-bold scale-95 active:scale-90 transition-transform">
+                Hire Me
+            </button>
+<button class="md:hidden text-primary" id="menuBtn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<!-- Mobile Navigation Drawer -->
+<div class="fixed inset-0 z-[60] transform translate-x-full transition-transform duration-300 pointer-events-none" id="drawer">
+<div class="absolute inset-0 bg-black/50 backdrop-blur-sm" id="drawerOverlay"></div>
+<div class="absolute right-0 top-0 h-full w-80 bg-surface-container-high shadow-xl p-4 flex flex-col gap-4 pointer-events-auto">
+<div class="flex justify-between items-center mb-4">
+<span class="font-headline-md text-headline-md text-primary">Menu</span>
+<button class="text-on-surface" id="closeBtn"><span class="material-symbols-outlined">close</span></button>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-4 p-4 bg-primary-container text-on-primary-container rounded-lg font-body-lg text-body-lg" href="#home">
+<span class="material-symbols-outlined">home</span> Home
+                </a>
+<a class="flex items-center gap-4 p-4 text-on-surface-variant hover:bg-surface-variant rounded-lg font-body-lg text-body-lg" href="#services">
+<span class="material-symbols-outlined">settings_suggest</span> Services
+                </a>
+<a class="flex items-center gap-4 p-4 text-on-surface-variant hover:bg-surface-variant rounded-lg font-body-lg text-body-lg" href="#about">
+<span class="material-symbols-outlined">person</span> About me
+                </a>
+<a class="flex items-center gap-4 p-4 text-on-surface-variant hover:bg-surface-variant rounded-lg font-body-lg text-body-lg" href="#portfolio">
+<span class="material-symbols-outlined">work</span> Portfolio
+                </a>
+<a class="flex items-center gap-4 p-4 text-on-surface-variant hover:bg-surface-variant rounded-lg font-body-lg text-body-lg" href="#contact">
+<span class="material-symbols-outlined">mail</span> Contact me
+                </a>
+</nav>
+</div>
+</div>
+<main>
+<!-- Hero Section -->
+<section class="pt-[140px] pb-section-gap px-6 max-w-[1200px] mx-auto flex flex-col items-center text-center" id="home">
+<div class="relative mb-12 group">
+<div class="absolute -inset-2 rounded-full bg-primary/20 blur-xl group-hover:bg-primary/30 transition-all duration-700"></div>
+<div class="relative w-[320px] h-[320px] md:w-[450px] md:h-[450px] rounded-full border-4 border-primary/40 p-2 overflow-hidden neon-glow transition-transform duration-500 hover:scale-[1.02]">
+<div class="w-full h-full rounded-full overflow-hidden bg-surface-container border-2 border-primary">
+<img alt="Wassim Alla" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A professional close-up portrait of a UI/UX designer named Wassim Alla, styled with a sophisticated cinematic atmosphere. He is wearing a sharp, modern beige blazer over a dark shirt. The portrait is framed in a perfect circle with a vibrant red neon glow border that emanates a digital aura. The lighting is high-contrast, emphasizing the precision and technical expertise of a high-end creative professional in a dark-mode portfolio setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ1jROxkfVjE5r2N-IVviNAGPIXEreLwZ83m8SpGm1npCKAqRaJ_toUtA-N-pf_UdOKLAHBbPot41iNXFn3jwkA0hHlqsT4ModbWog3lAoWF76OBkxZ_9ZVqFn8F52T5i8GhgKYukZcqyp-frZSTLq5YDRiDU-OXK9Tf9DVp_Ju78yyLb0JL27Xc18uKrzpc4piGK8wf3sciTOfQFG1W1W_OTWkHyiBEW0YD6_8EjVNVQfs_v5tTERC2lnsDkjW12ojt31O7u-DsD6"/>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-widest">Hi I am</p>
+<h1 class="font-display-lg-mobile md:font-display-lg md:text-display-lg text-display-lg-mobile text-on-background">
+                    Wassim Alla <br/>
+<span class="text-primary/80">UI/UX designer</span>
+</h1>
+<div class="flex justify-center gap-6 py-6">
+<a class="w-10 h-10 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center hover:text-primary transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center hover:text-primary transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center hover:text-primary transition-all duration-300" href="#">
+<span class="material-symbols-outlined text-[20px]">alternate_email</span>
+</a>
+</div>
+<div class="flex flex-wrap justify-center gap-4 mt-8">
+<button class="px-8 py-3 bg-primary-container text-on-primary-container rounded-full font-bold hover:brightness-110 transition-all active:scale-95">Hire Me</button>
+<button class="px-8 py-3 border border-primary text-primary rounded-full font-bold hover:bg-primary/10 transition-all active:scale-95">Download CV</button>
+</div>
+</div>
+<!-- Stats Bar -->
+<div class="grid grid-cols-3 gap-8 mt-24 w-full max-w-4xl border-t border-b border-outline-variant py-8">
+<div class="text-center">
+<p class="font-display-lg-mobile text-display-lg-mobile text-primary">7</p>
+<p class="font-label-sm text-label-sm opacity-60">Month Experience</p>
+</div>
+<div class="text-center">
+<p class="font-display-lg-mobile text-display-lg-mobile text-primary">10+</p>
+<p class="font-label-sm text-label-sm opacity-60">Project done</p>
+</div>
+<div class="text-center">
+<p class="font-display-lg-mobile text-display-lg-mobile text-primary">80+</p>
+<p class="font-label-sm text-label-sm opacity-60">Happy Clients</p>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-section-gap px-6 bg-surface-container-low" id="services">
+<div class="max-w-[1200px] mx-auto text-center mb-16">
+<h2 class="font-headline-md text-headline-md mb-4">Services</h2>
+<p class="font-body-md text-body-md opacity-60 max-w-2xl mx-auto">
+                    Services are tailored, reliable, and designed to deliver exceptional value and results
+                </p>
+</div>
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service Cards -->
+<div class="glass-card p-8 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-[40px] mb-6">desktop_windows</span>
+<h3 class="font-headline-md text-primary mb-4 text-xl">Desktop app Design</h3>
+<p class="font-body-md text-body-md opacity-60">Exceptionally well-crafted, reflecting a deep understanding of usability, precision, and polished interfaces.</p>
+</div>
+<div class="glass-card p-8 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-[40px] mb-6">smartphone</span>
+<h3 class="font-headline-md text-primary mb-4 text-xl">Android app Design</h3>
+<p class="font-body-md text-body-md opacity-60">Thoughtfully designed, showing strong attention to user experience, smooth interactions and material guidelines.</p>
+</div>
+<div class="glass-card p-8 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-[40px] mb-6">phone_iphone</span>
+<h3 class="font-headline-md text-primary mb-4 text-xl">iOS App Design</h3>
+<p class="font-body-md text-body-md opacity-60">Intuitive, polished, and carefully designed to create a seamless iOS experience following HIG standards.</p>
+</div>
+<div class="glass-card p-8 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-[40px] mb-6">web</span>
+<h3 class="font-headline-md text-primary mb-4 text-xl">Desktop website Design</h3>
+<p class="font-body-md text-body-md opacity-60">Structured, visually clear, and crafted to make every desktop browsing experience smooth and engaging.</p>
+</div>
+<div class="glass-card p-8 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-[40px] mb-6">devices</span>
+<h3 class="font-headline-md text-primary mb-4 text-xl">Mobile website Design</h3>
+<p class="font-body-md text-body-md opacity-60">Optimized, user-friendly, and crafted to make mobile browsing effortless and enjoyable on all screen sizes.</p>
+</div>
+<div class="glass-card p-8 rounded-xl hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-[40px] mb-6">analytics</span>
+<h3 class="font-headline-md text-primary mb-4 text-xl">Infographic Design</h3>
+<p class="font-body-md text-body-md opacity-60">Visually striking, well-organized, and crafted to convey information quickly and effectively through data visualization.</p>
+</div>
+</div>
+</section>
+<!-- About Me Section -->
+<section class="py-section-gap px-6" id="about">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="absolute -bottom-8 -right-8 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="relative rounded-3xl overflow-hidden aspect-[4/5] bg-surface-container border border-outline-variant">
+<img alt="About Wassim" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A professional full-body shot of Wassim Alla, a UI/UX designer, standing confidently in a minimalist setting. He is wearing a stylish light tan suit. The background is a dark, moody grey that complements the professional and technical aesthetic of his portfolio. The image is captured with soft, directional lighting that creates a cinematic look, reinforcing his identity as a premium digital designer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdwH6wDebob-Y4P_9Ea1AwVfBcMDxS5xovRDb4aoI73VTA9AXk7sefgd9136swdg5XY5bjItxIqGJDuRqz8wlM2Vi8njzDGFnYNtsymEvknTsi2IuYkpf8_lDOcych8s_YgyvGYNOxRbMPdk9CZ3vcCrzHUS3cA7F31QcYxukobd3TuCHAGqnSyuDgHqZT4_nG3Y0lj6VMNnYBwI0BsibDu56AhmbGVaGaUoLgkAt1gcP9VjpjJG4gJJpLAbOmWVvZH3yTUhX2i21p"/>
+</div>
+</div>
+<div class="space-y-8">
+<div class="text-left">
+<h2 class="font-headline-md text-headline-md mb-2">About Me</h2>
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-widest">User Interface And User Experience</p>
+</div>
+<p class="font-body-lg text-body-lg opacity-70 leading-relaxed">
+                        A UX/UI designer passionate about creating intuitive, polished, and user-centered digital experiences. I specialize in Infographic Design, Mobile and Desktop Website Design, iOS and Android App Design, and Desktop App Design, crafting each project to be visually appealing, highly functional, and seamless across all devices.
+                    </p>
+<p class="font-body-lg text-body-lg opacity-70 leading-relaxed">
+                        My work combines creativity, problem-solving, and attention to detail to simplify complex interactions, enhance usability, and align designs with brand identity. I take pride in transforming ideas into meaningful digital experiences that delight users, streamline interactions, and deliver real value.
+                    </p>
+<button class="flex items-center gap-2 px-8 py-3 border border-outline-variant hover:border-primary text-on-surface rounded-lg font-bold transition-all group">
+<span class="material-symbols-outlined group-hover:text-primary">download</span>
+                        Download CV
+                    </button>
+</div>
+</div>
+<!-- Skills Progress Rings -->
+<div class="max-w-[1200px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 mt-24">
+<div class="flex flex-col items-center gap-4">
+<div class="relative w-32 h-32 flex items-center justify-center">
+<svg class="w-full h-full progress-ring" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="transparent" r="45" stroke="#222222" stroke-width="8"></circle>
+<circle cx="50" cy="50" fill="transparent" r="45" stroke="#ff5540" stroke-dasharray="283" stroke-dashoffset="0" stroke-width="8"></circle>
+</svg>
+<span class="absolute font-headline-md text-lg">100%</span>
+</div>
+<p class="font-label-sm font-bold">Figma</p>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="relative w-32 h-32 flex items-center justify-center">
+<svg class="w-full h-full progress-ring" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="transparent" r="45" stroke="#222222" stroke-width="8"></circle>
+<circle cx="50" cy="50" fill="transparent" r="45" stroke="#ff5540" stroke-dasharray="283" stroke-dashoffset="0" stroke-width="8"></circle>
+</svg>
+<span class="absolute font-headline-md text-lg">100%</span>
+</div>
+<p class="font-label-sm font-bold">Adobe XD</p>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="relative w-32 h-32 flex items-center justify-center">
+<svg class="w-full h-full progress-ring" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="transparent" r="45" stroke="#222222" stroke-width="8"></circle>
+<circle cx="50" cy="50" fill="transparent" r="45" stroke="#ff5540" stroke-dasharray="283" stroke-dashoffset="113" stroke-width="8"></circle>
+</svg>
+<span class="absolute font-headline-md text-lg">60%</span>
+</div>
+<p class="font-label-sm font-bold">Miro</p>
+</div>
+<div class="flex flex-col items-center gap-4">
+<div class="relative w-32 h-32 flex items-center justify-center">
+<svg class="w-full h-full progress-ring" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="transparent" r="45" stroke="#222222" stroke-width="8"></circle>
+<circle cx="50" cy="50" fill="transparent" r="45" stroke="#ff5540" stroke-dasharray="283" stroke-dashoffset="85" stroke-width="8"></circle>
+</svg>
+<span class="absolute font-headline-md text-lg">70%</span>
+</div>
+<p class="font-label-sm font-bold">Adobe Illustrator</p>
+</div>
+</div>
+</section>
+<!-- Portfolio Section -->
+<section class="py-section-gap px-6 bg-surface-container-lowest" id="portfolio">
+<div class="max-w-[1200px] mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md mb-8">Portfolio</h2>
+<div class="flex flex-wrap justify-center gap-4">
+<button class="px-8 py-2 bg-primary-container text-on-primary-container rounded-lg font-bold transition-all">All</button>
+<button class="px-8 py-2 bg-surface-container border border-outline-variant hover:border-primary text-on-surface rounded-lg transition-all">Website Design</button>
+<button class="px-8 py-2 bg-surface-container border border-outline-variant hover:border-primary text-on-surface rounded-lg transition-all">App Mobile Design</button>
+<button class="px-8 py-2 bg-surface-container border border-outline-variant hover:border-primary text-on-surface rounded-lg transition-all">App Desktop</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Project Cards -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container border border-outline-variant aspect-[4/3] hover:border-primary/50 transition-all cursor-pointer">
+<img alt="Project 1" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-all duration-500 scale-105 group-hover:scale-100" data-alt="A high-fidelity digital interface mock-up for a premium mobile application. The screen displays a sleek dashboard with dark backgrounds and vibrant red accents, following a minimalist and technical design language. The UI elements include geometric progress indicators, clean typography, and a structured layout that showcases advanced UI/UX principles in a professional portfolio setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN0N98yRRqATNBrmaY9XJIB6cGSqhrkPalHDHotFAx7_633-qA9njeBtPSCfDHnP61_38YyQE_tONtSj6pn5yDb-QXVevft--AeUM_U4k13KW33__47qzFjk_o62byZW0lcwFXqB1oJopWhMfpau1UgeCkJtoYCe_diYX3FHlfMyfqt-xFu6kF2QxJrC34JssGbwvQyGzAZS3Pmjd_2QFsDYIVkPXr07jhP0-RK60VBbgS9vGAnn_8WjUiPb_AcNK2vC5fSXNewQ6k"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6 translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+<h4 class="font-headline-md text-xl mb-1">E-Commerce Platform</h4>
+<p class="font-label-sm text-primary">Website Design</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-surface-container border border-outline-variant aspect-[4/3] hover:border-primary/50 transition-all cursor-pointer">
+<img alt="Project 2" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-all duration-500 scale-105 group-hover:scale-100" data-alt="A sophisticated mobile app design presentation on a smartphone screen, featuring a dark-themed user interface with high-contrast red highlights. The layout includes clean cards, intuitive navigation icons, and cinematic depth achieved through subtle drop shadows and glassmorphism. This visual represents a modern, developer-grade digital product designed for maximum impact and professional precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh4hVWzOKr4Mt7vpkJo_nuTwGlb9gjv03dAWauhRebr10pdVYxLgX9Gfo_cjJ_UJ0GJCPDMEmWMm9jYdwM3sAn1--mH1p1K6-4GEEBPHSGlwIqnSdHOY1k7am5VVkYOcbDsV2Sehfm05pS8bL_ta12YZqNamJF8ktbcrzCf5wTj2usL-K1P9BQnOFyyaj4_pd9QsuSSXJN0pPzADrXYZLPL825yZQ1pbsjC8ZDgeN5hTtxvdxJskkNBz6lf3F737aHjQmfo9oiae4G"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6 translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+<h4 class="font-headline-md text-xl mb-1">Fintech Mobile App</h4>
+<p class="font-label-sm text-primary">Mobile App Design</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-surface-container border border-outline-variant aspect-[4/3] hover:border-primary/50 transition-all cursor-pointer">
+<img alt="Project 3" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 transition-all duration-500 scale-105 group-hover:scale-100" data-alt="A striking web dashboard layout displayed on a high-resolution desktop monitor. The interface uses a deep charcoal and black palette with intense red surgical accents for data visualization charts and action buttons. The design is highly technical and structured, reflecting a professional creative portfolio with a focus on authority and digital precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaTFzGWXfOFxRQZRtFlXOgob29DyzzXh5PZRRym7mo_0nZA90pS9x0XulmQWBxZWX1jSFi-mtzpljN9zmgWWeEcSTZ8JjDuJ1OFMSdLwrIdlyQYxsC6sQAamOWe-RbNwuhmrDQGYkrYm5yGCGwcqlQ0QNDCQqMyhCvTr2U1-njjoVuH4oeyGVPq1IdXLes4rZHvc26PSYpoF_-QbrJJHKZoYvPSfr3dpDIPmD28TE6VdhorhH1ANHJuTwuIlCSmrzqHlO6BBIE9wt2"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6 translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+<h4 class="font-headline-md text-xl mb-1">Crypto Dashboard</h4>
+<p class="font-label-sm text-primary">App Desktop</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap px-6" id="contact">
+<div class="max-w-[1200px] mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md mb-4">Contact me</h2>
+<p class="font-body-md text-body-md opacity-60">Cultivating Connections: Reach Out And Connect With Me</p>
+</div>
+<form class="max-w-4xl mx-auto space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm opacity-60">Name</label>
+<input class="w-full bg-surface-container border border-outline-variant focus:border-primary focus:ring-0 rounded-lg p-4 text-on-surface transition-all outline-none" placeholder="Your Name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm opacity-60">Email</label>
+<input class="w-full bg-surface-container border border-outline-variant focus:border-primary focus:ring-0 rounded-lg p-4 text-on-surface transition-all outline-none" placeholder="Your Email" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm opacity-60">Phone Number</label>
+<input class="w-full bg-surface-container border border-outline-variant focus:border-primary focus:ring-0 rounded-lg p-4 text-on-surface transition-all outline-none" placeholder="+212 ..." type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm opacity-60">Service Of Interest</label>
+<select class="w-full bg-surface-container border border-outline-variant focus:border-primary focus:ring-0 rounded-lg p-4 text-on-surface transition-all outline-none appearance-none">
+<option>UI/UX Design</option>
+<option>Mobile App Design</option>
+<option>Website Design</option>
+<option>Branding</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm opacity-60">Timeline</label>
+<input class="w-full bg-surface-container border border-outline-variant focus:border-primary focus:ring-0 rounded-lg p-4 text-on-surface transition-all outline-none" placeholder="Project Timeline" type="text"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm opacity-60">Project Details...</label>
+<textarea class="w-full bg-surface-container border border-outline-variant focus:border-primary focus:ring-0 rounded-lg p-4 text-on-surface transition-all outline-none" placeholder="Tell me about your project" rows="4"></textarea>
+</div>
+<div class="flex justify-end">
+<button class="px-12 py-3 bg-primary-container text-on-primary-container rounded-lg font-bold hover:brightness-110 active:scale-95 transition-all" type="submit">Send</button>
+</div>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background py-section-gap border-t border-surface-variant">
+<div class="max-w-[1200px] mx-auto flex flex-col items-center justify-center text-center px-4 space-y-8">
+<span class="font-headline-md text-headline-md font-bold text-on-background">W</span>
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#home">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#services">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#about">About me</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#portfolio">Portfolio</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md" href="#contact">Contact me</a>
+</nav>
+<div class="flex justify-center gap-6">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center opacity-80 hover:opacity-100 hover:text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">call</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center opacity-80 hover:opacity-100 hover:text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center opacity-80 hover:opacity-100 hover:text-primary hover:border-primary transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">alternate_email</span>
+</a>
+</div>
+<div class="flex flex-col md:flex-row gap-8 opacity-80">
+<a class="flex items-center gap-2 hover:text-primary transition-colors" href="mailto:allawassim93@gmail.com">
+<span class="material-symbols-outlined">mail</span> allawassim93@gmail.com
+                </a>
+<a class="flex items-center gap-2 hover:text-primary transition-colors" href="tel:+212610678496">
+<span class="material-symbols-outlined">call</span> +212 6 106 784 96
+                </a>
+</div>
+<p class="font-body-md text-body-md opacity-60 pt-8 border-t border-outline-variant w-full max-w-lg">
+                Designed by Wassim alla UI/UX designer
+            </p>
+</div>
+</footer>
+<script>
+        // Micro-interactions and Drawer logic
+        const menuBtn = document.getElementById('menuBtn');
+        const closeBtn = document.getElementById('closeBtn');
+        const drawer = document.getElementById('drawer');
+        const drawerOverlay = document.getElementById('drawerOverlay');
+
+        function toggleDrawer() {
+            drawer.classList.toggle('translate-x-full');
+            drawer.classList.toggle('pointer-events-none');
+        }
+
+        menuBtn.addEventListener('click', toggleDrawer);
+        closeBtn.addEventListener('click', toggleDrawer);
+        drawerOverlay.addEventListener('click', toggleDrawer);
+
+        // Smooth scroll for anchors
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                if(!drawer.classList.contains('translate-x-full')) toggleDrawer();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple visibility observer for progress rings
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = "0";
+            section.style.transform = "translateY(20px)";
+            section.style.transition = "all 0.8s ease-out";
+            observer.observe(section);
+        });
+    </script>
+</body></html>
